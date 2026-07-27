@@ -143,8 +143,8 @@ var questions = [
   },
   {
     q: "What is the yearly interest rate for a SML Finance NCD with an amount of 15 lakhs and above?",
-    opts: ["12.5%", "13%", "13.5%", "14.5%"],
-    a: "13%"
+    opts: ["12.5%", "12%", "13.5%", "14.5%"],
+    a: "12%"
   },
   {
     q: "What is the penalty for a customer who closes a Vanchinad NCD after 3 years?",
