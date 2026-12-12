@@ -69,7 +69,7 @@ var questions = [
   {
     q: "For a Sub Debt investment of 25 Lakhs or above with SML Finance, what is the yearly interest rate?",
     opts: ["12.50%", "13.50%", "14.50%", "13.00%"],
-    a: "14.50%"
+    a: "13.50%"
   },
   {
     q: "What is the period for a Doubling Scheme Golden Bond?",
@@ -143,8 +143,8 @@ var questions = [
   },
   {
     q: "What is the yearly interest rate for a SML Finance NCD with an amount of 15 lakhs and above?",
-    opts: ["12.5%", "12%", "13.5%", "14.5%"],
-    a: "12%"
+    opts: ["12.5%", "12%", "13.5%", "Currently No Issue"],
+    a: "Currently No Issue"
   },
   {
     q: "What is the penalty for a customer who closes a Vanchinad NCD after 3 years?",
